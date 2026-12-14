@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kritika Garg | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#000;--panel:#0c0c10d9;--star:#ffd98a;--ink:#f2f2f2;--line:#55555f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.6 Karla,sans-serif}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+nav{position:sticky;top:0;display:flex;flex-wrap:wrap;gap:16px;justify-content:center;padding:10px;background:#000e;z-index:2}
+a{color:var(--star)}
+section{max-width:900px;margin:auto;padding:56px 20px}
+h1,h2,h3{color:#ffd60a;font-family:'Cormorant Garamond',serif;line-height:1.15;margin:0 0 14px}
+h1{font-size:clamp(3rem,11vw,6rem)}h2{font-size:2.4rem}h3{font-size:1.5rem}
+header{min-height:85vh;display:flex;flex-direction:column;justify-content:center;text-align:center}
+button{font:700 1rem Karla,sans-serif;background:var(--star);color:var(--sky);border:0;border-radius:30px;padding:10px 20px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .15s}
+canvas.box{width:100%;display:block;border:1px solid var(--line);border-radius:18px;background:#000;touch-action:none}
+.pop{opacity:0;transform:translateY(50px) scale(.85)}
+section{transition:opacity .5s,transform .6s cubic-bezier(.2,1.5,.4,1)}
+@media(prefers-reduced-motion:reduce){.pop{opacity:1;transform:none}}
+dialog{background:#000;color:var(--ink);border:2px solid #ffd60a;border-radius:18px;width:min(92vw,520px);max-height:90vh;text-align:center}
+dialog::backdrop{background:#000c}
+dialog[open]{animation:boing .4s cubic-bezier(.2,1.5,.4,1)}
+@keyframes boing{from{opacity:0;transform:scale(.7)}}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<nav><a href="#about">About</a><a href="#project">Project</a><a href="#curiosity">Curiosity</a><a href="#game">Game</a><a href="#contact">Contact</a><button id="snd">Sound on</button></nav>
+
+<header><section>
+<h1>Kritika Garg</h1>
+<p>First-year B.Tech student in Computer Science and AI<br>Newton School of Technology, Rishihood University, Sonipat</p>
+<p>Drag anywhere in the sky to turn the stars.</p>
+</section></header>
+
+<section id="about">
+<h2>About me</h2>
+<p>I’m a curious extrovert who likes questions without easy answers, whether it’s an AI problem, a murder mystery or the story behind an old curse. I look at the real-world problem first and the technology second, then try to build something that makes things a little better.</p>
+<div class="grid">
+<div class="card"><h3>The builder</h3>I’m studying computer science and AI, know Java and am drawn to product development and entrepreneurship.</div>
+<div class="card"><h3>The investigator</h3>Murder mysteries, paranormal activities and tales of curses and ghosts keep me asking what really happened.</div>
+<div class="card"><h3>The thinker</h3>Research, public policy and war equipment make me curious about how ideas and technology shape the world.</div>
+<div class="card"><h3>The people person</h3>I care about communities. I enjoy organising events, speaking in public, leading and working with people.</div>
+<div class="card"><h3>The creative side</h3>I like sketching and thinking about what new thing I can create next.</div>
+<div class="card"><h3>Skills</h3>Java, event organisation, event management, communication, leadership, public speaking, sketching</div>
+<div class="card"><h3>Education</h3>B.Tech CS and AI (first year)<br>Class 12: 71%<br>Class 10: 94%</div>
+</div>
+</section>
+
+<section id="project">
+<h2>Project: Scratchnotes</h2>
+<div class="card">
+<p>A website for students that I worked on creating.</p>
+<p>Short notes and guide pages, chapter-wise and mock test papers, and unlimited practice questions at the click of a button, plus more.</p>
+</div>
+<p style="text-align:center"><button onclick="document.getElementById('flow').showModal()">See how Scratchnotes works</button></p>
+<dialog id="flow"><h3>How Scratchnotes works</h3><svg viewBox="0 0 360 400" role="img" aria-label="Scratchnotes study path: short notes, chapter tests, mock tests, unlimited practice" style="display:block;width:100%;max-width:460px;margin:20px auto 0;font-family:Karla,sans-serif"><polyline points="50,50 310,150 50,250 310,350" fill="none" stroke="#ffd98a" stroke-width="2" stroke-dasharray="5 7"/><circle cx="50" cy="50" r="24" fill="#000" stroke="#ffd60a" stroke-width="2"/><text x="50" y="56" text-anchor="middle" fill="#ffd60a" font-size="18" font-weight="700">1</text><text x="86" y="48" text-anchor="start" fill="#ffd60a" font-size="18" font-weight="700">Short notes</text><text x="86" y="70" text-anchor="start" fill="#f2f2f2" font-size="14">Quick guide pages</text><circle cx="310" cy="150" r="24" fill="#000" stroke="#ffd60a" stroke-width="2"/><text x="310" y="156" text-anchor="middle" fill="#ffd60a" font-size="18" font-weight="700">2</text><text x="274" y="148" text-anchor="end" fill="#ffd60a" font-size="18" font-weight="700">Chapter tests</text><text x="274" y="170" text-anchor="end" fill="#f2f2f2" font-size="14">Check one topic at a time</text><circle cx="50" cy="250" r="24" fill="#000" stroke="#ffd60a" stroke-width="2"/><text x="50" y="256" text-anchor="middle" fill="#ffd60a" font-size="18" font-weight="700">3</text><text x="86" y="248" text-anchor="start" fill="#ffd60a" font-size="18" font-weight="700">Mock tests</text><text x="86" y="270" text-anchor="start" fill="#f2f2f2" font-size="14">Practise the full paper</text><circle cx="310" cy="350" r="24" fill="#000" stroke="#ffd60a" stroke-width="2"/><text x="310" y="356" text-anchor="middle" fill="#ffd60a" font-size="18" font-weight="700">4</text><text x="274" y="348" text-anchor="end" fill="#ffd60a" font-size="18" font-weight="700">Unlimited practice</text><text x="274" y="370" text-anchor="end" fill="#f2f2f2" font-size="14">New questions at a click</text></svg><form method="dialog" style="text-align:center"><button>Close</button></form></dialog>
+</section>
+
+<section id="curiosity">
+<h2>My constellation of curiosities</h2>
+<p>Drag to rotate. Tap a star to see how it connects.</p>
+<canvas id="map" class="box" height="420"></canvas>
+<div class="card" id="info" aria-live="polite">Pick a star.</div>
+</section>
+
+<section id="game">
+<h2>Take a break: Star Catcher</h2>
+<p>Catch gold stars, dodge grey asteroids. Move with your mouse, finger or arrow keys.</p>
+<p>Score: <b id="score">0</b> &nbsp; Best: <b id="best">0</b> &nbsp; <button id="play">Start game</button></p>
+<canvas id="play-area" class="box" width="600" height="400"></canvas>
+</section>
+
+<section id="contact">
+<h2>Say hello</h2>
+<div class="grid" style="overflow-wrap:anywhere">
+<div class="card"><h3>Email</h3><a href="mailto:kritikagarg1611@gmail.com">kritikagarg1611@gmail.com</a></div>
+<div class="card"><h3>Phone</h3><a href="tel:+919988022103">9988022103</a></div>
+<div class="card"><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/kritika-garg-97b94442a" target="_blank">View my profile</a></div>
+<div class="card"><h3>GitHub</h3><a href="https://github.com/kritikagarg16-bit" target="_blank">kritikagarg16-bit</a></div>
+<div class="card"><h3>Location</h3>Sonipat, Haryana</div>
+</div>
+</section>
+
+<script>
+const $=id=>document.getElementById(id), still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function rot([x,y,z],a,b){const c=Math.cos(a),s=Math.sin(a);[x,z]=[x*c-z*s,x*s+z*c];const d=Math.cos(b),t=Math.sin(b);[y,z]=[y*d-z*t,y*t+z*d];return[x,y,z]}
+
+/* 3D background sky */
+const bg=$('bg'),g=bg.getContext('2d');
+const stars=Array.from({length:220},()=>[0,0,0].map(()=>Math.random()*2-1));
+let ay=0,ax=0,drag=null;
+addEventListener('pointerdown',e=>{if(!e.target.closest('canvas.box,a,button'))drag=[e.clientX,e.clientY]});
+addEventListener('pointermove',e=>{if(drag){ay+=(e.clientX-drag[0])*.004;ax+=(e.clientY-drag[1])*.004;drag=[e.clientX,e.clientY]}});
+['pointerup','pointercancel'].forEach(n=>addEventListener(n,()=>drag=null));
+function sky(){
+ const w=bg.width=innerWidth,h=bg.height=innerHeight,m=Math.max(w,h)*.8;
+ if(!still)ay+=.001;
+ const p=stars.map(s=>{const[x,y,z]=rot(s,ay,ax),k=1/(z+2.2);return[w/2+x*m*k,h/2+y*m*k,k]});
+ g.strokeStyle='#ffffff30';
+ p.forEach((a,i)=>{g.fillStyle='#ffe9b8';g.beginPath();g.arc(a[0],a[1],a[2]*2.2,0,7);g.fill();
+  for(let j=i+1;j<p.length;j++){const b=p[j];if(Math.hypot(a[0]-b[0],a[1]-b[1])<70){g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}});
+ requestAnimationFrame(sky)}
+sky();
+
+/* Interest constellation */
+const nodes=[
+['AI problems',0,-.9,0,'The centre of it: using AI on real problems.'],
+['Murder mysteries',.85,-.35,.3,'Clues and patterns, the same thinking that AI problems need.'],
+['Curses and ghosts',.55,.6,-.6,'Old stories that invite questions about what really happened.'],
+['Paranormal',-.4,.85,.4,'Testing strange claims against evidence.'],
+['War equipment',-.9,.15,-.3,'How technology shaped history.'],
+['Product and startups',-.55,-.5,.65,'Turning a problem into something people use.'],
+['Research and policy',.1,.15,-.95,'Asking what works and who it helps.']];
+const links=[[0,1],[1,2],[2,3],[3,4],[4,0],[0,5],[5,6],[6,0],[6,2]];
+const map=$('map'),m=map.getContext('2d');
+let by=0,bx=.2,hold=null,moved=0,sel=-1,pts=[];
+map.onpointerdown=e=>{hold=[e.clientX,e.clientY];moved=0;map.setPointerCapture(e.pointerId)};
+map.onpointermove=e=>{if(hold){const dx=e.clientX-hold[0],dy=e.clientY-hold[1];by+=dx*.008;bx+=dy*.008;moved+=Math.abs(dx)+Math.abs(dy);hold=[e.clientX,e.clientY]}};
+map.onpointerup=e=>{hold=null;if(moved>8)return;const r=map.getBoundingClientRect();
+ const i=pts.findIndex(p=>Math.hypot(p[0]-(e.clientX-r.left),p[1]-(e.clientY-r.top))<30);
+ if(i<0)return;sel=i;
+ const near=links.filter(l=>l.includes(i)).map(l=>nodes[l[0]==i?l[1]:l[0]][0]);
+ $('info').innerHTML=`<h3>${nodes[i][0]}</h3>${nodes[i][4]}<br>Connected to: ${near.join(', ')}`};
+function draw(){
+ const w=map.width=map.clientWidth,h=map.height,r=Math.min(w*.36,h*.42);
+ if(!hold&&sel<0&&!still)by+=.003;
+ pts=nodes.map(n=>{const[x,y,z]=rot(n.slice(1,4),by,bx),k=2.6/(z+2.8);return[w/2+x*r*k,h/2+y*r*k,k]});
+ links.forEach(([a,b])=>{m.strokeStyle=a==sel||b==sel?'#ffd98a':'#ffffff66';m.beginPath();m.moveTo(pts[a][0],pts[a][1]);m.lineTo(pts[b][0],pts[b][1]);m.stroke()});
+ m.textAlign='center';
+ pts.forEach(([x,y,k],i)=>{m.fillStyle=i==sel?'#fff':'#ffd98a';m.shadowColor='#ffd98a';m.shadowBlur=15;m.beginPath();m.arc(x,y,7*k,0,7);m.fill();m.shadowBlur=0;m.fillStyle='#eeeaff';m.font=`${12*k+1}px Karla,sans-serif`;m.fillText(nodes[i][0],x,y+22*k)});
+ requestAnimationFrame(draw)}
+draw();
+
+/* Card tilt */
+document.querySelectorAll('.card:not(#info)').forEach(c=>{
+ c.onpointermove=e=>{if(still)return;const r=c.getBoundingClientRect();c.style.transform=`perspective(700px) rotateY(${((e.clientX-r.left)/r.width-.5)*10}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*10}deg)`};
+ c.onpointerleave=()=>c.style.transform=''});
+
+/* Game */
+const cv=$('play-area'),q=cv.getContext('2d');
+let ship=300,items=[],score=0,best=0,on=false,t=0,keys={};
+const steer=e=>{const r=cv.getBoundingClientRect();ship=(e.clientX-r.left)*600/r.width};
+cv.onpointermove=cv.onpointerdown=steer;
+addEventListener('keydown',e=>{if(on&&e.key.startsWith('Arrow')){keys[e.key]=1;e.preventDefault()}});
+addEventListener('keyup',e=>keys[e.key]=0);
+function paint(msg){
+ q.clearRect(0,0,600,400);q.textAlign='center';q.font='32px serif';
+ items.forEach(o=>q.fillText(o.star?'⭐':'🪨',o.x,o.y));
+ q.fillText('🚀',ship,380);
+ if(msg){q.fillStyle='#fff';q.fillText(msg,300,200)}}
+function loop(){
+ if(!on)return;
+ ship+=((keys.ArrowRight||0)-(keys.ArrowLeft||0))*6;ship=Math.max(20,Math.min(580,ship));
+ if(++t%40==0)items.push({x:30+Math.random()*540,y:0,star:Math.random()<.6});
+ for(const o of items){o.y+=2.5+Math.min(score/100,2);
+  if(Math.abs(o.x-ship)<30&&Math.abs(o.y-368)<22){if(o.star){score+=10;o.y=999}else on=false}}
+ items=items.filter(o=>o.y<420);
+ best=Math.max(best,score);$('score').textContent=score;$('best').textContent=best;
+ paint(on?'':'Game over! Score: '+score);
+ if(on)requestAnimationFrame(loop);else $('play').textContent='Play again'}
+$('play').onclick=()=>{if(on)return;items=[];score=0;t=0;on=true;$('play').textContent='Playing…';loop()};
+paint('Press Start game');
+
+/* Sound: plays music.mp3 if it sits beside this file, otherwise a soft built-in space hum */
+const song=new Audio('music.mp3');song.loop=true;
+let ac,playing=false,useSong=true;
+function hum(){
+ ac=new AudioContext();const v=ac.createGain();v.gain.value=.05;v.connect(ac.destination);
+ [110,164.8,220,329.6].forEach((f,i)=>{const o=ac.createOscillator(),l=ac.createOscillator(),a=ac.createGain(),d=ac.createGain();o.frequency.value=f;l.frequency.value=.05+i*.03;a.gain.value=.5;d.gain.value=.4;l.connect(d);d.connect(a.gain);o.connect(a);a.connect(v);o.start();l.start()})}
+$('snd').onclick=async()=>{
+ playing=!playing;$('snd').textContent=playing?'Sound off':'Sound on';
+ if(!playing){song.pause();ac&&ac.suspend();return}
+ if(useSong){try{await song.play();return}catch(e){useSong=false}}
+ if(!playing)return;
+ ac?ac.resume():hum()};
+
+/* Pop-up sections */
+if('IntersectionObserver' in window){
+ const seen=new IntersectionObserver(list=>list.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pop');seen.unobserve(e.target)}}),{threshold:.1});
+ document.querySelectorAll('section').forEach(x=>{x.classList.add('pop');seen.observe(x)})}
+</script>
+</body>
+</html>
